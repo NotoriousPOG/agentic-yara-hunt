@@ -1,0 +1,3 @@
+https://github.com/ThreatDefence/agentic-attack-detections
+3e80803e25cc2b6f97e752e0fce9825ad5228245
+rules/*.yar are copied unchanged from frameworks/*/yara/

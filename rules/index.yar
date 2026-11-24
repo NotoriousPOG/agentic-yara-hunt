@@ -1,0 +1,12 @@
+/* Vendored from ThreatDefence/agentic-attack-detections 3e80803e25cc2b6f97e752e0fce9825ad5228245 */
+include "./agent-zero.yar"
+include "./artex.yar"
+include "./cairn.yar"
+include "./cyberstrikeai.yar"
+include "./hermes.yar"
+include "./hexstrike.yar"
+include "./pentagi.yar"
+include "./pentestswarm.yar"
+include "./redamon.yar"
+include "./strix.yar"
+include "./xalgorix.yar"
